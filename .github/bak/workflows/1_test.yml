@@ -39,7 +39,7 @@ jobs:
       working-directory: ./SelectNetwork.PackageService
       shell: bash
       run: |
-        dotnet restore "./${{ env.SOLUTION_NAME }}" -s https://api.nuget.org/v3/index.json -s https://nuget.selise.biz/nuget
+        dotnet restore "./${{ env.SOLUTION_NAME }}" -s https://api.nuget.org/v3/index.json -s https://nuget.seliseblocks.com/nuget
         dotnet build "./${{ env.SOLUTION_NAME }}" --no-incremental
         
         for project in ${{ steps.find-projects.outputs.projects }}; do
